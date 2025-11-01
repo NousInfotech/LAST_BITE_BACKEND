@@ -6,7 +6,6 @@ dist/
 build/
 
 # Environment variables
-.env
 
 # Logs
 logs/
@@ -20,7 +19,6 @@ yarn-error.log*
 Thumbs.db
 
 # VS Code
-.vscode/
 
 # TypeScript
 *.tsbuildinfo
@@ -35,7 +33,6 @@ pids/
 *.pid.lock
 
 # Optional: dotenv override files
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -43,3 +40,8 @@ pids/
 personal-note.txt
 
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
